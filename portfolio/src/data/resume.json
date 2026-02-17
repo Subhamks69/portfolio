@@ -1,0 +1,126 @@
+{
+    "personalInfo": {
+        "name": "Subham Kumar Sahu",
+        "email": "ss6622759@gmail.com",
+        "phone": "+91 7873178585",
+        "location": "Randha, Berhampur, Odisha",
+        "roles": [
+            "Video Editor",
+            "3D Artist",
+            "CS Student"
+        ]
+    },
+    "careerObjective": "Seeking opportunities to grow by working on YouTube videos, reels/shorts, college projects, and freelance tasks.",
+    "education": [
+        {
+            "degree": "B.Tech, Computer Science & Engineering",
+            "institution": "National Institute of Science and Technology",
+            "year": "2024 - 2028",
+            "details": "Pursuing Bachelor of Technology in CSE."
+        },
+        {
+            "degree": "Senior Secondary (XII)",
+            "institution": "Gyana Vikash Higher Secondary School",
+            "year": "2022 - 2024",
+            "details": "Science Stream | Percentage: 68.16% | Council Of Higher Secondary Education"
+        },
+        {
+            "degree": "Secondary (X)",
+            "institution": "Saraswati Sishu Vidya Mandir",
+            "year": "2020 - 2022",
+            "details": "Percentage: 85.50% | Board Of Secondary Education | District Awardee"
+        }
+    ],
+    "skills": {
+        "creative": [
+            {
+                "name": "Video Editing",
+                "level": 90
+            },
+            {
+                "name": "3D Animation",
+                "level": 75
+            },
+            {
+                "name": "Cinematography",
+                "level": 80
+            },
+            {
+                "name": "Blender 3D",
+                "level": 70
+            },
+            {
+                "name": "Adobe Premiere / CapCut",
+                "level": 85
+            },
+            {
+                "name": "Color Correction",
+                "level": 75
+            },
+            {
+                "name": "Photo Editing",
+                "level": 85
+            }
+        ],
+        "technical": [
+            {
+                "name": "C / C++",
+                "level": 80
+            },
+            {
+                "name": "HTML / CSS",
+                "level": 85
+            },
+            {
+                "name": "React",
+                "level": 60
+            },
+            {
+                "name": "Linux",
+                "level": 70
+            },
+            {
+                "name": "DSA",
+                "level": 65
+            },
+            {
+                "name": "MS Office",
+                "level": 90
+            }
+        ]
+    },
+    "projects": [
+        {
+            "title": "Cinematic Reel",
+            "category": "Video Editing",
+            "description": "Edited 50+ short videos and practiced cinematic color grading.",
+            "image": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44c?auto=format&fit=crop&q=80&w=800",
+            "color": "purple"
+        },
+        {
+            "title": "3D Animation Portfolio",
+            "category": "3D Art",
+            "description": "Animated 30+ 3D animations and modeled various 3D assets in Blender.",
+            "image": "https://images.unsplash.com/photo-1617791160505-6f00504e3519?auto=format&fit=crop&q=80&w=800",
+            "color": "pink"
+        },
+        {
+            "title": "College Event Highlights",
+            "category": "Video Production",
+            "description": "Edited 100+ templates and created highlight videos for college events.",
+            "image": "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&q=80&w=800",
+            "color": "blue"
+        },
+        {
+            "title": "Portfolio Website",
+            "category": "Web Dev",
+            "description": "Responsive React portfolio with modern animations.",
+            "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800",
+            "color": "cyan"
+        }
+    ],
+    "social": {
+        "email": "ss6622759@gmail.com",
+        "phone": "+91 7873178585"
+    }
+}
